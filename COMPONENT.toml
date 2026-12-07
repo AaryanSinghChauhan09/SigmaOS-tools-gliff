@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-gliff"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "tools gliff component"
 upstream = []
