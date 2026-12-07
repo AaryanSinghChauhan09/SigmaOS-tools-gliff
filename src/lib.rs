@@ -77,6 +77,10 @@ impl GliffSession {
     pub fn events_processed(&self) -> usize {
         self.events_queued
     }
+
+    pub fn fps_limit(&self) -> u32 {
+        self.fps_limit
+    }
 }
 
 #[cfg(test)]
