@@ -113,7 +113,10 @@ mod gliff_extra_tests {
         let mut session = GliffSession::new("10.0.0.1", 8080);
         session.connect().unwrap();
         // Act
-        let ok = session.send_input(InputEvent::Key { keycode: 65, pressed: true });
+        let ok = session.send_input(InputEvent::Key {
+            keycode: 65,
+            pressed: true,
+        });
         // Assert
         assert!(ok);
         assert_eq!(session.events_processed(), 1);
