@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-gliff-maintenance
-description: Maintain SigmaOS-tools-gliff (system): tools gliff component
+description: "Maintain SigmaOS-tools-gliff (system): tools gliff component"
 ---
 
 # SigmaOS-tools-gliff Maintenance & Parity Skill
