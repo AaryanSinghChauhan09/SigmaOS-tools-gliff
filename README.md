@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## CLI
+
+```
+usage: gliff session <host> <port> [--events SPEC] [--disconnect]
+```
+
 ## Next milestone
 
 Hardware and runtime integration
