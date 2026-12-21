@@ -4,7 +4,7 @@ tools gliff component
 
 ## Overview
 
-`SigmaOS-tools-gliff` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-gliff` — SigmaOS Tools Gliff - Hyprland remote desktop protocol and stream orchestrator. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
