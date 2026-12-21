@@ -7,7 +7,7 @@ description = "SigmaOS Tools Gliff - Hyprland remote desktop protocol and stream
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-gliff"]
 depends_on = []
 
 [maturity]
