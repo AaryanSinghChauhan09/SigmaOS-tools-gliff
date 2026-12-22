@@ -3,7 +3,7 @@ name = "sigmaos-tools-gliff"
 version = "0.1.0"
 edition = "2021"
 authors = ["Aaryan Singh Chauhan <aaryansinghchauhan@sigmaos.internal>"]
-description = "Remote desktop protocol and display streaming engine for Hyprland"
+description = "SigmaOS Tools Gliff - Hyprland remote desktop protocol and stream orchestrator"
 license = "GPL-3.0-or-later"
 
 [dependencies]
