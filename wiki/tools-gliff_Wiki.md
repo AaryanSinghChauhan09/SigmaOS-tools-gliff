@@ -4,7 +4,7 @@ tools gliff component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-gliff`
 - **Maturity:** Implemented
 - **Language:** rust
 
