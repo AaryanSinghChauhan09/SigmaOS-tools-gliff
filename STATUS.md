@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Tools Gliff - Hyprland remote desktop protocol and stream orchestrator
+- **Description:** Hyprland remote desktop protocol and stream orchestrator
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-gliff` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

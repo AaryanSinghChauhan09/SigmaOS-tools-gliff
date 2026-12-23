@@ -3,7 +3,7 @@ name = "SigmaOS-tools-gliff"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS Tools Gliff - Hyprland remote desktop protocol and stream orchestrator"
+description = "Hyprland remote desktop protocol and stream orchestrator"
 license = "GPL-3.0-or-later"
 upstream = []
 

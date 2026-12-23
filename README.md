@@ -1,6 +1,6 @@
 # SigmaOS-tools-gliff
 
-- **Description:** SigmaOS Tools Gliff - Hyprland remote desktop protocol and stream orchestrator
+- **Description:** Hyprland remote desktop protocol and stream orchestrator
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~275 non-empty LOC
 - **Tests:** `tests/` present
