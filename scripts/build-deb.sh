@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Hyprland remote desktop protocol and stream orchestrator
- Hyprland remote desktop protocol and stream orchestrator
+ SigmaOS component: Hyprland remote desktop protocol and stream orchestrator
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
