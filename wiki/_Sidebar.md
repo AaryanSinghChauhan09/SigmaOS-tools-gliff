@@ -1,6 +1,7 @@
 ## SigmaOS-tools-gliff
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tools-gliff — Development Plan
 - [tools-gliff_Wiki](tools-gliff_Wiki.md) — SigmaOS-tools-gliff Component Wiki
 
 ## Fleet
